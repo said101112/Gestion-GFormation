@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="15" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="org.example.gestionformetudiant.Controllers.AddStudentController"
+      style="-fx-padding: 20; -fx-background-color: white;">
+
+    <Label text="Nouvel Étudiant" style="-fx-font-size: 18px; -fx-font-weight: bold; -fx-text-fill: #2c3e50;"/>
+    <Separator/>
+
+    <GridPane vgap="10" hgap="10">
+        <Label text="ID (Auto):" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+        <TextField fx:id="idField" editable="false" style="-fx-background-color: #ecf0f1;" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+        <Label text="Nom :" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+        <TextField fx:id="nameField" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+        <Label text="Moyenne :" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+        <TextField fx:id="moyenneField" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+    </GridPane>
+
+    <HBox spacing="10" alignment="CENTER_RIGHT">
+        <Button text="Annuler" onAction="#handleCancel"/>
+        <Button text="Enregistrer" onAction="#handleSave" style="-fx-background-color: #2ecc71; -fx-text-fill: white; -fx-font-weight: bold;"/>
+    </HBox>
+</VBox>
